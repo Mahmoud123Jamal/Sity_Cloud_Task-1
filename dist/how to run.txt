@@ -1,0 +1,16 @@
+open -> Cmd on this path 
+write : npm run preview
+and click enter 
+
+and open the link that shown in CMD in the browser.
+
+
+- like: " path\dist>`npm run preview`
+
+> landing-page@0.0.0 preview
+> vite preview
+
+  ➜  Local:   http://localhost:4173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
